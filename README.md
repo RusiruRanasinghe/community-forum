@@ -1,71 +1,29 @@
 # Community Forum
 
-A full-stack community forum web app built with React and Node.js.
+A modern full-stack community forum platform built with React, Node.js, and MongoDB. Users can create discussions, interact through comments and voting, and manage their profiles in a responsive and user-friendly interface.
 
 ## Features
 
-- User authentication (register, login, logout)
-- Create, edit and delete posts
-- Categories and tag filtering
-- Search posts by title
-- Upvote and downvote posts
-- Comment and reply on posts
-- User profiles with bio and stats
-- Responsive design
+- Secure user authentication with JWT
+- Create, edit, and delete posts
+- Post categories and search functionality
+- Upvote and downvote system
+- Nested comments and replies
+- User profile management
+- Responsive UI for desktop and mobile
 
 ## Tech Stack
 
-**Frontend**
-- React + Vite
-- React Router
+### Frontend
+- React
+- Vite
 - Tailwind CSS
+- React Router
 - Axios
-- Lucide React icons
 
-**Backend**
-- Node.js + Express
-- MongoDB + Mongoose
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 - JWT Authentication
-- Bcrypt password hashing
-
-## Getting Started
-
-### Prerequisites
-- Node.js v18+
-- MongoDB Atlas account
-
-### Setup
-
-1. Clone the repo
-   git clone https://github.com/yourusername/community-forum.git
-   cd community-forum
-
-2. Setup backend
-   cd server
-   npm install
-   cp .env.example .env
-   # Add your MongoDB URI and JWT secret to .env
-   npm run dev
-
-3. Setup frontend
-   cd client
-   npm install
-   npm run dev
-
-4. Open http://localhost:5173
-
-## Environment Variables
-
-Create a `.env` file in the server folder:
-
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-
-## Screenshots
-
-(Add screenshots here)
-
-## License
-
-MIT
